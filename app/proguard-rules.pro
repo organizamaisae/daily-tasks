@@ -1,0 +1,1 @@
+# Regras extras de ofuscacao (nao usadas com isMinifyEnabled = false).

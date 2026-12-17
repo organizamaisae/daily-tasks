@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tarefas do Dia</string>
+
+    <string name="day_summary">%1$s — %2$d de %3$d concluídas</string>
+    <string name="empty_state">Nenhuma tarefa para este dia.\nToque no botão + para adicionar.</string>
+
+    <string name="add_task">Adicionar tarefa</string>
+    <string name="new_task_title">Nova tarefa — %1$s</string>
+    <string name="task_hint">Ex.: Beber 2L de água</string>
+    <string name="add">Adicionar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="empty_task_error">Digite um nome para a tarefa</string>
+
+    <string name="delete">Excluir</string>
+    <string name="delete_title">Excluir tarefa</string>
+    <string name="delete_message">Deseja excluir “%1$s”?</string>
+    <string name="delete_task">Excluir tarefa</string>
+</resources>
